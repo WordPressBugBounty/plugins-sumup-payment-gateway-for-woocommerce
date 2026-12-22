@@ -1,6 +1,6 @@
 {
   "name": "sumup-payment-gateway-for-woocommerce",
-  "version": "2.18.0",
+  "version": "2.18.1",
   "private": true,
   "description": "SumUp's plugin for WooCommerce to accept payments",
   "engines": {
@@ -28,15 +28,15 @@
   "license": "Apache-2.0",
   "homepage": "https://github.com/sumup/sumup-plugin-for-woocommerce#readme",
   "devDependencies": {
-    "@babel/core": "^7.25.7",
-    "@biomejs/biome": "^2.6.4",
+    "@babel/core": "^7.29.17",
+    "@biomejs/biome": "^2.6.10",
     "@wordpress/babel-preset-default": "8.55.0",
     "@wordpress/jest-preset-default": "14.2.0",
     "@wordpress/scripts": "^37.0.0",
     "archiver": "^8.0.0",
-    "babel-jest": "30.5.0",
-    "jest": "30.5.0",
-    "jest-environment-jsdom": "30.5.0",
+    "babel-jest": "30.5.2",
+    "jest": "30.5.2",
+    "jest-environment-jsdom": "30.5.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },

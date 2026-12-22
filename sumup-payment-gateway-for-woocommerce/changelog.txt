@@ -1,5 +1,10 @@
 *** SumUp Payment Gateway For WooCommerce Changelog ***
 
+2026-12-22 - version 2.18.1
+
+* Fixed - Show the default SumUp title and description at classic checkout when the merchant has never saved those settings.
+* Fixed - Let WooCommerce Checkout Blocks redirect shoppers to their order confirmation instead of asking them to retry payment when WooCommerce recovers a repeated submission.
+
 2026-11-02 - version 2.18.0
 
 * Security: Require verified order access before payment returns can expose order details or redirect to an order page.

@@ -2,9 +2,9 @@
 Contributors: sumup
 Tags: sumup, payment gateway, woocommerce, payments, ecommerce
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.18.0
+Stable tag: 2.18.1
 License: Apache-2.0
 License URI: https://www.apache.org/licenses/LICENSE-2.0
 
@@ -119,6 +119,10 @@ For account-specific help with setup or testing, contact SumUp support through t
 Yes. Test the integration fully before enabling live payments.
 
 == Changelog ==
+= 2.18.1 - 2026-12-22 =
+* Fixed: Show the default SumUp title and description at classic checkout when the merchant has never saved those settings.
+* Fixed: Let WooCommerce Checkout Blocks redirect shoppers to their order confirmation instead of asking them to retry payment when WooCommerce recovers a repeated submission.
+
 = 2.18.0 - 2026-11-02 =
 * Security: Require verified order access before payment returns can expose order details or redirect to an order page.
 * Security: Stop automatic connection changes when browsing settings and ignore payment instructions supplied in thank-you-page URLs.
@@ -378,6 +382,9 @@ Yes. Test the integration fully before enabling live payments.
 * Initial release.
 
 == Upgrade Notice ==
+= 2.18.1 =
+* Update to restore missing SumUp checkout text and prevent unnecessary payment retry prompts in Checkout Blocks.
+
 = 2.18.0 =
 * Security release protecting order information. Pending PIX/Boleto instructions now stay in the SumUp payment widget; historical copies are no longer displayed.
 

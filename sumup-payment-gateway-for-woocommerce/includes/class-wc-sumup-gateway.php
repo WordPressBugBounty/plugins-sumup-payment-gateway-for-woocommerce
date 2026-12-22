@@ -69,14 +69,15 @@ class WC_Gateway_SumUp extends \WC_Payment_Gateway {
 	 * Constructor.
 	 */
 	public function __construct() {
-		/* Init options */
-		$this->init_options();
+		$this->id = 'sumup';
 
-		/* Load the form fields */
+		// WooCommerce uses field defaults for options the merchant hasn't saved yet.
 		$this->init_form_fields();
 
 		/* Load the settings */
 		$this->init_settings();
+
+		$this->init_options();
 
 		/* Load actions */
 		$this->init_actions();
@@ -89,7 +90,6 @@ class WC_Gateway_SumUp extends \WC_Payment_Gateway {
 	 * @version  1.0.0
 	 */
 	public function init_options() {
-		$this->id                    = 'sumup';
 		$this->method_title          = __( 'SumUp', 'sumup-payment-gateway-for-woocommerce' );
 		$this->icon                  = WC_SUMUP_PLUGIN_URL . '/assets/images/sumup-logo.svg';
 		$this->method_description    = __( 'Accept credit and debit cards with SumUp, plus eligible payment methods such as Apple Pay, Google Pay, PayPal, Bancontact, and iDEAL.', 'sumup-payment-gateway-for-woocommerce' );

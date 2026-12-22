@@ -116,6 +116,19 @@ const Content = ({ eventRegistration, activePaymentMethod, emitResponse }) => {
 
       const checkoutContext = buildCheckoutContext(checkoutData);
 
+      // The Store API can recover a submitted order with only a redirect.
+      // Let Blocks finish checkout without opening another payment widget.
+      if (
+        paymentStatus === 'success' &&
+        !checkoutContext.checkoutId &&
+        typeof processingResponse.redirectUrl === 'string' &&
+        processingResponse.redirectUrl.trim() &&
+        paymentDetails.redirect === processingResponse.redirectUrl &&
+        Object.keys(paymentDetails).length === 1
+      ) {
+        return undefined;
+      }
+
       if (
         !checkoutContext.checkoutId ||
         !checkoutContext.orderId ||

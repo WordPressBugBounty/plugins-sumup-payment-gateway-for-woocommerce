@@ -20,9 +20,14 @@ These dependencies do not define the plugin runtime contract for merchants. They
 The following npm packages must not be auto-updated by Dependabot:
 
 - `@wordpress/scripts`
-- `react`
+- `react` and `react-dom`
+- `@wordpress/babel-preset-default` and `@wordpress/jest-preset-default`
 
 Keep these aligned with the oldest WordPress and WooCommerce versions that we support, because they influence the block checkout integration and the JavaScript that is compiled against WordPress-provided packages.
+
+Review major `@babel/core` upgrades with the WordPress Babel preset. Keep React
+and React DOM on matching supported versions. Jest patch updates can be grouped
+with safe tooling updates.
 
 Before bumping one of them manually:
 
